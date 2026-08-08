@@ -1,0 +1,123 @@
+/* css styles */
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  margin-top: 2rem;
+  margin-bottom: 4rem;
+}
+
+/* Image*/
+
+.about-image {
+  flex: 0 0 35%;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 50%;
+  display: block;
+}
+
+/* Normal bio text placement?*/
+
+.about-text {
+  flex: 1;
+  padding-right: 2rem;
+}
+
+.about-text h1 {
+  margin-top: 0;
+  font-size: 2.8rem;
+  margin-bottom: 0.75rem;
+}
+
+.position {
+  font-size: 1.05rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Postdoc and university bio*/
+
+.about-text a {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.about-text a:hover {
+  text-decoration: underline;
+}
+
+/* Navigation */
+
+.navbar {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.navbar-brand {
+  font-weight: 600;
+  font-size: 1.15rem;
+}
+
+.navbar-nav .nav-link {
+  font-size: 0.95rem;
+  margin-left: 0.75rem;
+}
+
+.navbar-nav .nav-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Accent color */
+
+a {
+  color: #2f6f7e;
+}
+
+a:hover {
+  color: #1f4f5a;
+}
+
+/* Research card layout */
+
+.research-card {
+  background: #fafafa;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.research-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.research-card h3 {
+  margin-top: 0;
+  color: #2f6f7e;
+}
+
+/* Research card image*/
+.research-card {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.research-card-text {
+  flex: 1;
+}
+
+.research-card-image {
+  flex: 0 0 35%;
+}
+
+.research-card-image img {
+  width: 100%;
+  border-radius: 6px;
+}

@@ -1,0 +1,51 @@
+---
+title: "Research"
+---
+
+My research focuses on understanding how uncertainty in Earth system model processes influences our ability to understand and predict climate.
+
+::: {.research-card}
+::: {.research-card-text}
+
+### Earth System Model Uncertainty
+
+Earth system models represent a complex set of physical processes that govern the climate system. Uncertainty in how these processes are parameterized can lead to substantial differences in simulated climate and climate response.
+
+I use perturbed physics ensembles to investigate how uncertainty in individual model processes propagates into climate forcing, feedbacks, and impacts.
+:::
+::: {.research-card-image}
+
+<!-- ![Earth system model uncertainty](images/research-uncertainty.png) -->
+
+:::
+:::
+
+::: {.research-card}
+::: {.research-card-text}
+### Aerosol–Cloud Interactions
+
+Aerosol–cloud interactions remain an important source of uncertainty in estimates of anthropogenic climate forcing.
+
+My research examines how uncertainty in aerosol and cloud processes influences aerosol forcing and how these uncertainties vary across different climate states and environments.
+:::
+::: {.research-card-image}
+
+<!-- ![Aerosol-cloud interactions](images/research-aerosol-cloud.png) -->
+
+:::
+:::
+
+::: {.research-card}
+::: {.research-card-text}
+### Climate Forcing, Feedbacks & Extremes
+
+I am interested in how process-level uncertainty affects larger-scale climate responses, including radiative forcing, climate feedbacks, and extreme precipitation.
+
+A particular focus of my current work is understanding whether the influence of uncertain model processes changes as the climate state changes.
+:::
+::: {.research-card-image}
+
+<!-- ![Climate forcing](images/research-climateforcing.png) -->
+
+:::
+:::
