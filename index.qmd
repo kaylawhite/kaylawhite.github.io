@@ -6,7 +6,7 @@ title: "Kayla White"
 
 ::: {.about-image}
 
-![Kayla White](images/profile.jpeg)
+![](images/profile.jpeg)
 
 :::
 

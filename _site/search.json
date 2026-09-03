@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Kayla White",
     "section": "",
-    "text": "Kayla White\n\n\n\n\n\nPostdoctoral Researcher Department of Atmospheric Sciences University of Hawaiʻi at Mānoa\n\nI am a climate scientist interested in understanding how uncertainty in Earth system model processes affects our understanding of climate forcing, feedbacks, and impacts.\nGoogle Scholar · ORCID · GitHub · LinkedIn"
+    "text": "Postdoctoral Researcher Department of Atmospheric Sciences University of Hawaiʻi at Mānoa\n\nI am a climate scientist interested in understanding how uncertainty in Earth system model processes affects our understanding of climate forcing, feedbacks, and impacts.\nGoogle Scholar · ORCID · GitHub · LinkedIn"
   },
   {
     "objectID": "about.html",
@@ -53,7 +53,7 @@
     "href": "publications.html",
     "title": "Publications",
     "section": "",
-    "text": "My publications."
+    "text": "My publications span aerosol–cloud interactions, climate forcing and feedbacks, and uncertainty in Earth system models.\nGoogle Scholar →"
   },
   {
     "objectID": "research.html#earth-system-model-uncertainty",
@@ -75,5 +75,26 @@
     "title": "Research",
     "section": "Climate Forcing, Feedbacks & Extremes",
     "text": "Climate Forcing, Feedbacks & Extremes\nI am interested in how process-level uncertainty affects larger-scale climate responses, including radiative forcing, climate feedbacks, and extreme precipitation.\nA particular focus of my current work is understanding whether the influence of uncertain model processes changes as the climate state changes."
+  },
+  {
+    "objectID": "publications.html#section",
+    "href": "publications.html#section",
+    "title": "Publications",
+    "section": "2026",
+    "text": "2026\n\nTitle of Paper\nAuthor 1, Kayla White, Author 3, et al.\nJournal Name\nPaper · DOI"
+  },
+  {
+    "objectID": "publications.html#section-1",
+    "href": "publications.html#section-1",
+    "title": "Publications",
+    "section": "2025",
+    "text": "2025\n\nTitle of Paper\nAuthor 1, Kayla White, Author 3, et al.\nJournal Name\nPaper · DOI"
+  },
+  {
+    "objectID": "publications.html#section-2",
+    "href": "publications.html#section-2",
+    "title": "Publications",
+    "section": "2024",
+    "text": "2024\n\nTitle of Paper\nAuthor 1, Kayla White, Author 3, et al.\nJournal Name\nPaper · DOI"
   }
 ]

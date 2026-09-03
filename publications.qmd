@@ -2,4 +2,33 @@
 title: "Publications"
 ---
 
-My publications.
+My publications span aerosol–cloud interactions, climate forcing and feedbacks, and uncertainty in Earth system models.
+
+[Google Scholar →](#)
+
+## 2026
+
+### Title of Paper
+
+Author 1, **Kayla White**, Author 3, et al.  
+*Journal Name*
+
+[Paper](#) · [DOI](#)
+
+## 2025
+
+### Title of Paper
+
+Author 1, **Kayla White**, Author 3, et al.  
+*Journal Name*
+
+[Paper](#) · [DOI](#)
+
+## 2024
+
+### Title of Paper
+
+Author 1, **Kayla White**, Author 3, et al.  
+*Journal Name*
+
+[Paper](#) · [DOI](#)
