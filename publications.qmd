@@ -1,34 +1,76 @@
+
 ---
 title: "Publications"
+format:
+  html:
+    toc: false
 ---
 
-My publications span aerosol–cloud interactions, climate forcing and feedbacks, and uncertainty in Earth system models.
+For a complete and up-to-date record, please visit my [Google Scholar profile](https://scholar.google.com/citations?user=JLfw3AcAAAAJ&hl=en&oi=ao).
 
-[Google Scholar →](#)
+## Peer-reviewed publications
 
-## 2026
+Zhao, X.; Deser, C.; Persad, G.; Phillips, A. S.; **White, K.**; Rosenbloom, N. (2026). [Separating atmospheric and ocean-mediated impacts of time-evolving industrial and biomass burning aerosols on historical boreal summer climate](https://doi.org/10.1175/JCLI-D-25-0599.1). *Journal of Climate*. https://doi.org/10.1175/JCLI-D-25-0599.1
 
-### Title of Paper
+**White, K.**; Liu, D.; Persad, G. (2025). [Absence of Aerosol Indirect Effect Dependence on Background Climate State in NCAR CESM2](https://doi.org/10.1175/JCLI-D-23-0755.1). *Journal of Climate*, 38(1), 147–163. https://doi.org/10.1175/JCLI-D-23-0755.1
 
-Author 1, **Kayla White**, Author 3, et al.  
-*Journal Name*
+## Manuscripts under review or revision
 
-[Paper](#) · [DOI](#)
+Zhao, X.; Deser, C.; Persad, G.; Phillips, A. S.; **White, K.**; Takamura, T.; Kosaka, Y.; Rosenbloom, N. (2027). “Evolving atmospheric and ocean-mediated aerosol effects on Northern Hemisphere summer synoptic storm variability.” *npj Climate and Atmospheric Science*. **[Submitted]**
 
-## 2025
+Roeder, K.; **White, K.**; Zhao, X.; Persad, G. (2027). “Climate Impacts of Anthropogenic Aerosols Are Not Globally Co-Located with Aerosols’ Atmospheric Distribution.” *Environmental Research: Climate*. **[Under revision]**
 
-### Title of Paper
+**White, K.**; Persad, G.; Samset, B. H.; Deser, C.; Phillips, A. S.; Wilcox, L.; Lund, M. T.; Zhao, X. (2027). “Anthropogenic Aerosols Dominate Forced Historical Summertime Precipitation Trends in Populated Regions.” *Communications Earth & Environment*. **[Under revision]**
 
-Author 1, **Kayla White**, Author 3, et al.  
-*Journal Name*
+## Works in preparation
 
-[Paper](#) · [DOI](#)
+**White, K.**; Arenson, T.; Torri, G.; McCoy, D. T.; Nugent, J. M.; Brown, H.; Small-Griswold, J. (2027). “Parametric Influence on Hydrologic Scaling and Sensitivity in E3SMv3 PPE.” *[In preparation]*
 
-## 2024
+**White, K.**; Persad, G.; Deser, C.; Phillips, A. S.; Zhao, X.; Liang, Y. (2026). “Quantifying Anthropogenic Aerosols’ Role in Historical Radiative Feedback Parameter Evolution.” *[In preparation]*
 
-### Title of Paper
+## Doctoral Dissertation and Undergraduate Thesis
 
-Author 1, **Kayla White**, Author 3, et al.  
-*Journal Name*
+**White, K.** (2026). [The Role of the Spatial Pattern of Anthropogenic Aerosols and Their Influence on Climate Change over the Historical Period in the Presence of Greenhouse Gases](https://repositories.lib.utexas.edu/items/8419f8b6-3807-4212-8ea0-a9fbc60fce27). *Doctoral dissertation*, University of Texas at Austin, Department of Earth and Planetary Sciences, Jackson School of Geosciences. Defended May 2026.
 
-[Paper](#) · [DOI](#)
+**White, K.** (2021). [Simulating the Effects of Climate Change on Cloud Formations Around Mountainous Islands](https://scholarspace.manoa.hawaii.edu/items/bbf40757-66a0-4812-8c03-e295848b9152). *Undergraduate thesis*, University of Hawaiʻi at Mānoa.
+
+
+
+
+## Presentations
+
+::: {.presentation-list}
+
+- **White, K.**, Aerenson, T., Torri, G., McCoy, D. T., Nugent, J. M., Brown, H., Small-Griswold, J. (2026). “Climate-State Dependence of Aerosol-Cloud Parameter
+Sensitivity in E3SMv3 PPE.” *American Geophysical Union*, GC431-0423, San Francisco, CA. *(Poster presentation)*
+
+- **White, K.** (2026). “The Role of the Spatial Pattern of Anthropogenic Aerosols and Their Influence on Climate Change over the Historical Period in the Presence of Greenhouse Gases.” *(Public Doctoral Defense)*, *Department of Earth and Planetary Sciences*, Jackson School of Geosciences, University of Texas at Austin, Austin, TX. *(Oral Presentation)*
+
+- **White, K.**, Persad, G., Deser, C., Phillips, A., Zhao, X., (2026). "Quantifying Anthropogenic Aerosols' Role in Historical Radiative Feedback Parameter Evolution." *CMIP Community Workshop 2026*, PLE2.2, Kyoto, Japan. [Abstract](https://cmip2026.org/presentations/) *(Oral Presentation)*
+
+- **White, K.**, Persad, G., Deser, C., Phillips, A., Zhao, X. (2025). “Quantifying Anthropogenic Aerosols’ Role in Historical Radiative Feedback Parameter Evolution.” *American Geophysical Union*, A34B-02, New Orleans, LA. [Abstract](https://scixplorer.org/abs/2025AGUFMA34B...02W/abstract?fromADS=true&ads_compat=1) *(Oral presentation)*
+
+- Roeder, K., **White, K.**, Persad, G., Phillips, A. (2025). “Investigation of the Temporally Evolving Pattern Correlation Between Anthropogenic Aerosols and Their Climatic Impacts.” *American Geophysical Union*, New Orleans, LA. [Abstract](https://scixplorer.org/abs/2025AGUFMA43T.2407R/abstract?fromADS=true&ads_compat=1) *(Poster presentation)*
+
+- **White, K.**, Persad, G., Deser, C., Phillips, A., Zhao, X. (2025). “Quantifying Anthropogenic Aerosols’ Role in Historical Radiative Feedback Parameter Evolution.” *Radiation and Climate Gordon Research Seminar*, Lewiston, ME. *(Poster presentation)*
+
+- **White, K.**, Persad, G., Deser, C., Phillips, A., Zhao, X. (2025). “Quantifying Anthropogenic Aerosols’ Role in Historical Radiative Feedback Parameter Evolution.” *Radiation and Climate Gordon Research Conference*, Lewiston, ME. *(Poster presentation)*
+
+- **White, K.** (2025). “Aerosols in Climate and Atmospheric Science.” *P.E.O. International Austin CR & JI Chapter Meeting*, Austin, TX. *(Oral presentation)*
+
+- **White, K.**, Liu, D., Persad, G. (2025). “Absence of Aerosol Indirect Effect Dependence on Background Climate State in NCAR CESM2.” *Fall 2025 Climate System Physics Guest Lecture*, The University of Texas at Austin. *(Invited presentation)*
+
+- **White, K.**, Persad, G., Samset, B. H., Lund, M. T. (2024). “The Diversity and Contribution of Aerosol vs. GHGs to Historical Precipitation Trends Using SFLEs.” *Early Career Researcher Symposium*, Oslo, Norway. *(Oral presentation)*
+
+- **White, K.**, Persad, G., Samset, B. H., Lund, M. T., Wilcox, L. (2024). “The Diversity and Contribution of Aerosol vs. GHGs to Historical Precipitation Trends Using SFLEs.” *Heterogeneous Climate Forcing Closing Workshop*, Oslo, Norway. *(Oral presentation)*
+
+- **White, K.**, Persad, G., Deser, C., Phillips, A., Lund, M. T. (2024). “Anthropogenic Aerosols Dominate the Forced Contribution to Historical Precipitation Trends in Populated Regions.” *American Geophysical Union*, A31O-1930, Washington, D.C. [Abstract](https://ui.adsabs.harvard.edu/abs/2024AGUFMA31O..193W/abstract). *(Invited author poster presentation)*
+
+- **White, K.**, Persad, G. (2022). “Investigating the Dependence of Aerosol Indirect Effects on Background Climate State in CESM2.” *American Geophysical Union*, A45G-04, Chicago, IL. [Abstract](https://ui.adsabs.harvard.edu/abs/2022AGUFM.A45G..04W). *(Oral presentation)*
+
+- **White, K.** (2023). “Investigating the Dependence of Aerosol Indirect Effects on Background Climate State in CESM2.” *National Center for Atmospheric Research*, Boulder, CO. *(Oral presentation)*
+
+- **White, K.** (2021). “Simulating the Effects of Climate Change on Cloud Formations Around Mountainous Islands.” *Global Environmental Science Symposium*, University of Hawaiʻi at Mānoa, Honolulu, HI. *(Oral presentation)*
+
+- **White, K.**, Johnson, J. (2019). “Seawords: Expanding Horizons.” *Marine Option Program Student Skill Project Symposium*, Kahului, HI. *(Oral presentation)*
+

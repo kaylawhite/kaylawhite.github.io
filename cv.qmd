@@ -1,5 +1,24 @@
+
 ---
-title: "CV"
+title: "Curriculum Vitae"
+format:
+  html:
+    toc: false
 ---
 
-Curriculum vitae.
+My curriculum vitae is currently being updated. A downloadable PDF version will be available here soon.
+
+For a summary of my research and publications, please visit the [Research](research.qmd) and [Publications](publications.qmd) pages, or feel free to [Contact](contact.qmd) me directly.
+
+
+<!-- Later, export CV as 'Kayla_White_CV.pdf', place it in /files, and add:
+
+[Download my CV (PDF)](files/Kayla_White_CV.pdf)
+
+<iframe
+  src="files/Kayla_White_CV.pdf"
+  width="100%"
+  height="900px"
+  style="border: none;">
+</iframe>
+ -->

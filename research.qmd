@@ -1,51 +1,54 @@
+
 ---
 title: "Research"
+format:
+  html:
+    toc: false
 ---
 
-My research focuses on understanding how uncertainty in Earth system model processes influences our ability to understand and predict climate.
+My research focuses on understanding how anthropogenic forcing and uncertainty in atmospheric processes shape climate variability, feedbacks, and hydrological responses through Earth system modeling.
 
 ::: {.research-card}
 ::: {.research-card-text}
 
-### Earth System Model Uncertainty
+### Anthropogenic Aerosol–Climate Interactions
 
-Earth system models represent a complex set of physical processes that govern the climate system. Uncertainty in how these processes are parameterized can lead to substantial differences in simulated climate and climate response.
+Anthropogenic aerosols influence the climate system through their interactions with radiation and clouds, affecting Earth's energy balance, atmospheric circulation, and precipitation. These interactions remain a major source of uncertainty in estimates of historical and future climate change.
 
-I use perturbed physics ensembles to investigate how uncertainty in individual model processes propagates into climate forcing, feedbacks, and impacts.
+My research investigates how the magnitude, spatial distribution, and temporal evolution of anthropogenic aerosol emissions influence climate responses. I am particularly interested in aerosol-cloud interactions, how models represent these processes, and how aerosol impacts vary across different climate states and models (i.e., MIPs).
+
 :::
 ::: {.research-card-image}
-
-<!-- ![Earth system model uncertainty](images/research-uncertainty.png) -->
-
-:::
-:::
-
-::: {.research-card}
-::: {.research-card-text}
-### Aerosol–Cloud Interactions
-
-Aerosol–cloud interactions remain an important source of uncertainty in estimates of anthropogenic climate forcing.
-
-My research examines how uncertainty in aerosol and cloud processes influences aerosol forcing and how these uncertainties vary across different climate states and environments.
-:::
-::: {.research-card-image}
-
-<!-- ![Aerosol-cloud interactions](images/research-aerosol-cloud.png) -->
-
+![Global sulfate trends](images/SO2_Trends_3.png)
 :::
 :::
 
 ::: {.research-card}
 ::: {.research-card-text}
-### Climate Forcing, Feedbacks & Extremes
 
-I am interested in how process-level uncertainty affects larger-scale climate responses, including radiative forcing, climate feedbacks, and extreme precipitation.
+### Climate Forcing, Feedbacks & Attribution
 
-A particular focus of my current work is understanding whether the influence of uncertain model processes changes as the climate state changes.
+The climate system responds to multiple interacting sources of anthropogenic forcing, with the dominant human-induced forcings being greenhouse gases and aerosols. Understanding their individual and combined contributions, and the feedbacks they induce, is essential for interpreting observed climate change and improving future climate projections.
+
+My research examines how the evolving influence of anthropogenic aerosols shapes historical climate trends, radiative feedbacks, and regional climate responses alongside greenhouse gases. I use frameworks like single-forcing initial condition large ensembles and available model intercomparison experiments to distinguish aerosol-driven changes from those associated with greenhouse gases and internal climate variability.
+
 :::
 ::: {.research-card-image}
+![Regional precipitation trends in Large Ensemble Single-Forcing Model Intercomparison Project (LESFMIP) experiments](images/ASIA_JJA_early.png)
+:::
+:::
 
-<!-- ![Climate forcing](images/research-climateforcing.png) -->
+::: {.research-card}
+::: {.research-card-text}
 
+### Earth System Model Uncertainty & Hydrological Change
+
+Earth system models (ESMs) rely on parameterizations to represent complex physical processes that take place on a sub-grid scale. Uncertainty in these representations in an individual model can propagate through the climate system, influencing simulated climate states, responses to warming, and projections of future change. Varied parameterizations across models further contribute to such uncertainty. 
+
+My current research uses perturbed parameter ensembles (PPEs) to investigate how uncertainty in atmospheric processes (e.g., aerosol-cloud interactions and precipitation processes) and their parameterizations affects the hydrological cycle. In particular, I examine how these uncertainties influence precipitation responses, changes in precipitation minus evaporation (P−E), and hydrological sensitivity under warming.
+
+:::
+::: {.research-card-image}
+![Nephele PPE precipitation response to warming](images/PRECT_map%20(4).png)
 :::
 :::

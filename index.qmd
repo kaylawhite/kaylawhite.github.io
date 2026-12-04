@@ -1,34 +1,61 @@
 ---
 title: "Kayla White"
+format:
+  html:
+    toc: false
 ---
+![](images/earth.png){.earth-doodle}
+
+<div class="position">
+
+**Postdoctoral Researcher**  
+Department of Atmospheric Sciences  
+University of Hawaiʻi at Mānoa
+
+</div>
 
 ::: {.about-container}
 
 ::: {.about-image}
 
-![](images/profile.jpeg)
+![](images/Headshot_1.jpeg)
 
 :::
 
 ::: {.about-text}
 
-<div class="position">
+I am a climate and atmospheric scientist interested in understanding how human activities influence the climate system, and how these impacts are represented in Earth system models (ESMs). My research focuses on how human-induced air pollution (aerosols) interacts with the broader climate system, and how we simulate projected climate under future scenarios. Particularly, I focus on anthropogenic aerosol-climate interactions, including aerosol-cloud interactions, aerosol radiative forcing, impacts on climate feedbacks, and their influence on regional and global precipitation. I am also interested in understanding how uncertainty in the representation of microphysical processes in ESMs affects the simulated climate responses. My current research examines how these parameterization uncertainties influence the hydrological cycle, particularly precipitation responses and hydrological sensitivity under extreme climate change.
 
-**Postdoctoral Researcher**<br>
-Department of Atmospheric Sciences<br>
-University of Hawaiʻi at Mānoa
-
-</div>
-
-I am a climate scientist interested in understanding how uncertainty in Earth system model processes affects our understanding of climate forcing, feedbacks, and impacts.
-
-[Google Scholar](#) · [ORCID](#) · [GitHub](#) · [LinkedIn](#)
+[Google Scholar](https://scholar.google.com/citations?view_op=list_works&hl=en&hl=en&user=JLfw3AcAAAAJ) · [ORCID](https://orcid.org/0009-0001-7768-9147) · [GitHub](https://github.com/kaylawhite) · [LinkedIn](www.linkedin.com/in/kayla-white20)
 
 :::
 
 :::
 
 ## News
-- **2026** — Add your latest research update here.
-- **2026** — Add another publication, conference, or research update here.
-- **2025** — Add an older publication, conference, or research update here.
+- **June 2026** — I started a postdoctoral position at the University of Hawaiʻi at Mānoa on the [PROCEED](https://proceed-esm.github.io/index.html#) project, in collaboration with the University of Wyoming.
+- **April 2026** — I successfully defended my PhD!
+
+## Research & Beyond
+
+::: {.photo-gallery}
+
+![](images/gallery/doc_grad.JPG){fig-alt="PhD graduation"}
+
+![](images/gallery/cesm_tutorial.png){fig-alt="2025 CESM Tutorial"}
+
+![](images/gallery/IMG_0971.jpeg){fig-alt="Undergraduate mentee presentation at AGU 2025"}
+
+![](images/gallery/IMG_1006.jpeg){fig-alt="AGU 2025"}
+
+![](images/gallery/IMG_7578.PNG){fig-alt="Persad Aero-Climate Lab at Radiation and Climate Gordon Research Conference 2025"}
+
+![](images/gallery/IMG_8243.jpeg){fig-alt="AGU 2025 presentation"}
+
+![](images/gallery/IMG_4872.jpg){fig-alt="AGU 2022 Presentation"}
+
+![](images/gallery/IMG_8841.JPG){fig-alt="PhD Graduation 2026"}
+
+![](images/gallery/IMG_5207.JPG){fig-alt="AGU 2024 Poster"}
+
+:::

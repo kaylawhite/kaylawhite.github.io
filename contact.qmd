@@ -1,5 +1,19 @@
 ---
 title: "Contact"
+format:
+  html:
+    toc: false
 ---
 
-Contact information.
+![](images/earth.png){.contact-earth}
+
+I am always happy to chat about my research, potential collaborations, and opportunities to connect. Please feel free to reach out!
+
+**Email:** [kaylamw AT hawaii.edu](mailto:kaylamw@hawaii.edu)
+
+**Department of Atmospheric Sciences**  
+University of Hawaiʻi at Mānoa  
+Honolulu, Hawaiʻi
+
+**Professional Profiles:**  
+[Google Scholar](https://scholar.google.com/citations?user=JLfw3AcAAAAJ&hl=en&oi=ao) · [ORCID](https://orcid.org/0009-0001-7768-9147) · [GitHub](https://github.com/kaylawhite)
