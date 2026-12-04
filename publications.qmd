@@ -74,3 +74,4 @@ Sensitivity in E3SMv3 PPE.” *American Geophysical Union*, GC431-0423, San Fran
 
 - **White, K.**, Johnson, J. (2019). “Seawords: Expanding Horizons.” *Marine Option Program Student Skill Project Symposium*, Kahului, HI. *(Oral presentation)*
 
+:::

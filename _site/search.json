@@ -1,40 +1,5 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Kayla White",
-    "section": "",
-    "text": "Postdoctoral Researcher\nDepartment of Atmospheric Sciences\nUniversity of Hawaiʻi at Mānoa"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site"
-  },
-  {
-    "objectID": "index.html#postdoctoral-researcher-in-the-department-of-atmospheric-sciences-at-the-university-of-hawaiʻi-at-mānoa",
-    "href": "index.html#postdoctoral-researcher-in-the-department-of-atmospheric-sciences-at-the-university-of-hawaiʻi-at-mānoa",
-    "title": "Kayla White",
-    "section": "",
-    "text": "I am a climate scientist interested in understanding how uncertainty in Earth system model processes affects our understanding of climate forcing, feedbacks, and impacts.\nGoogle Scholar · ORCID · GitHub · LinkedIn"
-  },
-  {
-    "objectID": "index.html#news",
-    "href": "index.html#news",
-    "title": "Kayla White",
-    "section": "News",
-    "text": "News\n\nJune 2026 — I started a postdoctoral position at the University of Hawaiʻi at Mānoa on the PROCEED project, in collaboration with the University of Wyoming.\nApril 2026 — I successfully defended my PhD!"
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "I am always happy to chat about my research, potential collaborations, and opportunities to connect. Please feel free to reach out!\nEmail: kaylamw AT hawaii.edu\nDepartment of Atmospheric Sciences\nUniversity of Hawaiʻi at Mānoa\nHonolulu, Hawaiʻi\nProfessional Profiles:\nGoogle Scholar · ORCID · GitHub"
-  },
-  {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "Curriculum Vitae",
@@ -42,60 +7,11 @@
     "text": "My curriculum vitae is currently being updated. A downloadable PDF version will be available here soon.\nFor a summary of my research and publications, please visit the Research and Publications pages, or feel free to Contact me directly."
   },
   {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
-    "section": "",
-    "text": "My research focuses on understanding how anthropogenic forcing and uncertainty in atmospheric processes shape climate variability, feedbacks, and hydrological responses through Earth system modeling.\n\n\nAnthropogenic Aerosol–Climate Interactions\nAnthropogenic aerosols influence the climate system through their interactions with radiation and clouds, affecting Earth’s energy balance, atmospheric circulation, and precipitation. These interactions remain a major source of uncertainty in estimates of historical and future climate change.\nMy research investigates how the magnitude, spatial distribution, and temporal evolution of anthropogenic aerosol emissions influence climate responses. I am particularly interested in aerosol-cloud interactions, how models represent these processes, and how aerosol impacts vary across different climate states and models (i.e., MIPs).\n\n\n\n\n\nGlobal sulfate trends\n\n\n\n\n\n\nClimate Forcing, Feedbacks & Attribution\nThe climate system responds to multiple interacting sources of anthropogenic forcing, with the dominant human-induced forcings being greenhouse gases and aerosols. Understanding their individual and combined contributions, and the feedbacks they induce, is essential for interpreting observed climate change and improving future climate projections.\nMy research examines how the evolving influence of anthropogenic aerosols shapes historical climate trends, radiative feedbacks, and regional climate responses alongside greenhouse gases. I use frameworks like single-forcing initial condition large ensembles and available model intercomparison experiments to distinguish aerosol-driven changes from those associated with greenhouse gases and internal climate variability.\n\n\n\n\n\nRegional precipitation trends in Large Ensemble Single-Forcing Model Intercomparison Project (LESFMIP) experiments\n\n\n\n\n\n\nEarth System Model Uncertainty & Hydrological Change\nEarth system models (ESMs) rely on parameterizations to represent complex physical processes that take place on a sub-grid scale. Uncertainty in these representations in an individual model can propagate through the climate system, influencing simulated climate states, responses to warming, and projections of future change. Varied parameterizations across models further contribute to such uncertainty.\nMy current research uses perturbed parameter ensembles (PPEs) to investigate how uncertainty in atmospheric processes (e.g., aerosol-cloud interactions and precipitation processes) and their parameterizations affects the hydrological cycle. In particular, I examine how these uncertainties influence precipitation responses, changes in precipitation minus evaporation (P−E), and hydrological sensitivity under warming.\n\n\n\n\n\nNephele PPE precipitation response to warming"
-  },
-  {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Publications",
     "section": "",
     "text": "For a complete and up-to-date record, please visit my Google Scholar profile."
-  },
-  {
-    "objectID": "research.html#earth-system-model-uncertainty",
-    "href": "research.html#earth-system-model-uncertainty",
-    "title": "Research",
-    "section": "Earth System Model Uncertainty",
-    "text": "Earth System Model Uncertainty\nEarth system models represent a complex set of physical processes that govern the climate system. Uncertainty in how these processes are parameterized can lead to substantial differences in simulated climate and climate response.\nI use perturbed physics ensembles to investigate how uncertainty in individual model processes propagates into climate forcing, feedbacks, and impacts."
-  },
-  {
-    "objectID": "research.html#aerosolcloud-interactions",
-    "href": "research.html#aerosolcloud-interactions",
-    "title": "Research",
-    "section": "Aerosol–Cloud Interactions",
-    "text": "Aerosol–Cloud Interactions\nAerosol–cloud interactions remain an important source of uncertainty in estimates of anthropogenic climate forcing.\nMy research examines how uncertainty in aerosol and cloud processes influences aerosol forcing and how these uncertainties vary across different climate states and environments."
-  },
-  {
-    "objectID": "research.html#climate-forcing-feedbacks-extremes",
-    "href": "research.html#climate-forcing-feedbacks-extremes",
-    "title": "Research",
-    "section": "Climate Forcing, Feedbacks & Extremes",
-    "text": "Climate Forcing, Feedbacks & Extremes\nI am interested in how process-level uncertainty affects larger-scale climate responses, including radiative forcing, climate feedbacks, and extreme precipitation.\nA particular focus of my current work is understanding whether the influence of uncertain model processes changes as the climate state changes."
-  },
-  {
-    "objectID": "publications.html#section",
-    "href": "publications.html#section",
-    "title": "Publications",
-    "section": "2026",
-    "text": "2026\n\nTitle of Paper\nAuthor 1, Kayla White, Author 3, et al.\nJournal Name\nPaper · DOI"
-  },
-  {
-    "objectID": "publications.html#section-1",
-    "href": "publications.html#section-1",
-    "title": "Publications",
-    "section": "2025",
-    "text": "2025\n\nTitle of Paper\nAuthor 1, Kayla White, Author 3, et al.\nJournal Name\nPaper · DOI"
-  },
-  {
-    "objectID": "publications.html#section-2",
-    "href": "publications.html#section-2",
-    "title": "Publications",
-    "section": "2024",
-    "text": "2024\n\nTitle of Paper\nAuthor 1, Kayla White, Author 3, et al.\nJournal Name\nPaper · DOI"
   },
   {
     "objectID": "publications.html#peer-reviewed-publications",
@@ -119,20 +35,6 @@
     "text": "Works in preparation\nWhite, K.; Arenson, T.; Torri, G.; McCoy, D. T.; Nugent, J. M.; Brown, H.; Small-Griswold, J. (2027). “Parametric Influence on Hydrologic Scaling and Sensitivity in E3SMv3 PPE.” [In preparation]\nWhite, K.; Persad, G.; Deser, C.; Phillips, A. S.; Zhao, X.; Liang, Y. (2026). “Quantifying Anthropogenic Aerosols’ Role in Historical Radiative Feedback Parameter Evolution.” [In preparation]"
   },
   {
-    "objectID": "publications.html#thesis",
-    "href": "publications.html#thesis",
-    "title": "Publications",
-    "section": "Thesis",
-    "text": "Thesis\nWhite, K. (2021). Simulating the Effects of Climate Change on Cloud Formations Around Mountainous Islands. Undergraduate thesis, University of Hawaiʻi at Mānoa."
-  },
-  {
-    "objectID": "publications.html#dissertation-and-undergraduate-thesis",
-    "href": "publications.html#dissertation-and-undergraduate-thesis",
-    "title": "Publications",
-    "section": "Dissertation and Undergraduate Thesis",
-    "text": "Dissertation and Undergraduate Thesis\nWhite, K. (2026). The Role of the Spatial Pattern of Anthropogenic Aerosols and Their Influence on Climate Change over the Historical Period in the Presence of Greenhouse Gases. Doctoral dissertation, University of Texas at Austin, Department of Earth and Planetary Sciences, Jackson School of Geosciences. Defended May 2026.\nWhite, K. (2021). Simulating the Effects of Climate Change on Cloud Formations Around Mountainous Islands. Undergraduate thesis, University of Hawaiʻi at Mānoa."
-  },
-  {
     "objectID": "publications.html#doctoral-dissertation-and-undergraduate-thesis",
     "href": "publications.html#doctoral-dissertation-and-undergraduate-thesis",
     "title": "Publications",
@@ -147,11 +49,25 @@
     "text": "Presentations\n\n\nWhite, K., Aerenson, T., Torri, G., McCoy, D. T., Nugent, J. M., Brown, H., Small-Griswold, J. (2026). “Climate-State Dependence of Aerosol-Cloud Parameter Sensitivity in E3SMv3 PPE.” American Geophysical Union, GC431-0423, San Francisco, CA. (Poster presentation)\nWhite, K. (2026). “The Role of the Spatial Pattern of Anthropogenic Aerosols and Their Influence on Climate Change over the Historical Period in the Presence of Greenhouse Gases.” (Public Doctoral Defense), Department of Earth and Planetary Sciences, Jackson School of Geosciences, University of Texas at Austin, Austin, TX. (Oral Presentation)\nWhite, K., Persad, G., Deser, C., Phillips, A., Zhao, X., (2026). “Quantifying Anthropogenic Aerosols’ Role in Historical Radiative Feedback Parameter Evolution.” CMIP Community Workshop 2026, PLE2.2, Kyoto, Japan. Abstract (Oral Presentation)\nWhite, K., Persad, G., Deser, C., Phillips, A., Zhao, X. (2025). “Quantifying Anthropogenic Aerosols’ Role in Historical Radiative Feedback Parameter Evolution.” American Geophysical Union, A34B-02, New Orleans, LA. Abstract (Oral presentation)\nRoeder, K., White, K., Persad, G., Phillips, A. (2025). “Investigation of the Temporally Evolving Pattern Correlation Between Anthropogenic Aerosols and Their Climatic Impacts.” American Geophysical Union, New Orleans, LA. Abstract (Poster presentation)\nWhite, K., Persad, G., Deser, C., Phillips, A., Zhao, X. (2025). “Quantifying Anthropogenic Aerosols’ Role in Historical Radiative Feedback Parameter Evolution.” Radiation and Climate Gordon Research Seminar, Lewiston, ME. (Poster presentation)\nWhite, K., Persad, G., Deser, C., Phillips, A., Zhao, X. (2025). “Quantifying Anthropogenic Aerosols’ Role in Historical Radiative Feedback Parameter Evolution.” Radiation and Climate Gordon Research Conference, Lewiston, ME. (Poster presentation)\nWhite, K. (2025). “Aerosols in Climate and Atmospheric Science.” P.E.O. International Austin CR & JI Chapter Meeting, Austin, TX. (Oral presentation)\nWhite, K., Liu, D., Persad, G. (2025). “Absence of Aerosol Indirect Effect Dependence on Background Climate State in NCAR CESM2.” Fall 2025 Climate System Physics Guest Lecture, The University of Texas at Austin. (Invited presentation)\nWhite, K., Persad, G., Samset, B. H., Lund, M. T. (2024). “The Diversity and Contribution of Aerosol vs. GHGs to Historical Precipitation Trends Using SFLEs.” Early Career Researcher Symposium, Oslo, Norway. (Oral presentation)\nWhite, K., Persad, G., Samset, B. H., Lund, M. T., Wilcox, L. (2024). “The Diversity and Contribution of Aerosol vs. GHGs to Historical Precipitation Trends Using SFLEs.” Heterogeneous Climate Forcing Closing Workshop, Oslo, Norway. (Oral presentation)\nWhite, K., Persad, G., Deser, C., Phillips, A., Lund, M. T. (2024). “Anthropogenic Aerosols Dominate the Forced Contribution to Historical Precipitation Trends in Populated Regions.” American Geophysical Union, A31O-1930, Washington, D.C. Abstract. (Invited author poster presentation)\nWhite, K., Persad, G. (2022). “Investigating the Dependence of Aerosol Indirect Effects on Background Climate State in CESM2.” American Geophysical Union, A45G-04, Chicago, IL. Abstract. (Oral presentation)\nWhite, K. (2023). “Investigating the Dependence of Aerosol Indirect Effects on Background Climate State in CESM2.” National Center for Atmospheric Research, Boulder, CO. (Oral presentation)\nWhite, K. (2021). “Simulating the Effects of Climate Change on Cloud Formations Around Mountainous Islands.” Global Environmental Science Symposium, University of Hawaiʻi at Mānoa, Honolulu, HI. (Oral presentation)\nWhite, K., Johnson, J. (2019). “Seawords: Expanding Horizons.” Marine Option Program Student Skill Project Symposium, Kahului, HI. (Oral presentation)"
   },
   {
-    "objectID": "cv.html#later-export-cv-as-kayla_white_cv.pdf-and-add-a-link-to-the-pdf-here.",
-    "href": "cv.html#later-export-cv-as-kayla_white_cv.pdf-and-add-a-link-to-the-pdf-here.",
-    "title": "Curriculum Vitae",
-    "section": "Later, export CV as ‘Kayla_white_CV.pdf’ and add a link to the PDF here.",
-    "text": "Later, export CV as ‘Kayla_white_CV.pdf’ and add a link to the PDF here."
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "I am always happy to chat about my research, potential collaborations, and opportunities to connect. Please feel free to reach out!\nEmail: kaylamw AT hawaii.edu\nDepartment of Atmospheric Sciences\nUniversity of Hawaiʻi at Mānoa\nHonolulu, Hawaiʻi\nProfessional Profiles:\nGoogle Scholar · ORCID · GitHub"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research focuses on understanding how anthropogenic forcing and uncertainty in atmospheric processes shape climate variability, feedbacks, and hydrological responses through Earth system modeling.\n\n\nAnthropogenic Aerosol–Climate Interactions\nAnthropogenic aerosols influence the climate system through their interactions with radiation and clouds, affecting Earth’s energy balance, atmospheric circulation, and precipitation. These interactions remain a major source of uncertainty in estimates of historical and future climate change.\nMy research investigates how the magnitude, spatial distribution, and temporal evolution of anthropogenic aerosol emissions influence climate responses. I am particularly interested in aerosol-cloud interactions, how models represent these processes, and how aerosol impacts vary across different climate states and models (i.e., MIPs).\n\n\n\n\n\nGlobal sulfate trends\n\n\n\n\n\n\nClimate Forcing, Feedbacks & Attribution\nThe climate system responds to multiple interacting sources of anthropogenic forcing, with the dominant human-induced forcings being greenhouse gases and aerosols. Understanding their individual and combined contributions, and the feedbacks they induce, is essential for interpreting observed climate change and improving future climate projections.\nMy research examines how the evolving influence of anthropogenic aerosols shapes historical climate trends, radiative feedbacks, and regional climate responses alongside greenhouse gases. I use frameworks like single-forcing initial condition large ensembles and available model intercomparison experiments to distinguish aerosol-driven changes from those associated with greenhouse gases and internal climate variability.\n\n\n\n\n\nRegional precipitation trends in Large Ensemble Single-Forcing Model Intercomparison Project (LESFMIP) experiments\n\n\n\n\n\n\nEarth System Model Uncertainty & Hydrological Change\nEarth system models (ESMs) rely on parameterizations to represent complex physical processes that take place on a sub-grid scale. Uncertainty in these representations in an individual model can propagate through the climate system, influencing simulated climate states, responses to warming, and projections of future change. Varied parameterizations across models further contribute to such uncertainty.\nMy current research uses perturbed parameter ensembles (PPEs) to investigate how uncertainty in atmospheric processes (e.g., aerosol-cloud interactions and precipitation processes) and their parameterizations affects the hydrological cycle. In particular, I examine how these uncertainties influence precipitation responses, changes in precipitation minus evaporation (P−E), and hydrological sensitivity under warming.\n\n\n\n\n\nNephele PPE precipitation response to warming"
+  },
+  {
+    "objectID": "index.html#news",
+    "href": "index.html#news",
+    "title": "Kayla White",
+    "section": "News",
+    "text": "News\n\nJune 2026 — I started a postdoctoral position at the University of Hawaiʻi at Mānoa on the PROCEED project, in collaboration with the University of Wyoming.\nApril 2026 — I successfully defended my PhD!"
   },
   {
     "objectID": "index.html#research-beyond",
@@ -159,5 +75,12 @@
     "title": "Kayla White",
     "section": "Research & Beyond",
     "text": "Research & Beyond"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
   }
 ]
