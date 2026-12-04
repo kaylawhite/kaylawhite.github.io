@@ -147,8 +147,9 @@ a:hover {
   border-radius: 8px;
 }
 
-/* Stack photos on smaller screens */
-@media (max-width: 700px) {
+@media (max-width:700px) {
+
+  /* Photo gallery */
   .photo-gallery {
     grid-template-columns: 1fr;
   }
@@ -156,12 +157,67 @@ a:hover {
   .photo-gallery img {
     height: auto;
   }
+
+  /* Homepage: stack headshot above introduction */
+  .about-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .about-image {
+    flex: none;
+    width: 100%;
+  }
+
+  .about-image img {
+    width: 100%;
+    max-width: 260px;
+    margin: 0 auto;
+  }
+
+  .about-text {
+    width: 100%;
+    padding-right: 0;
+  }
+
+  .about-text h1 {
+    font-size: 2.2rem;
+  }
+
+  /* Earth illustration: put it back into the normal page flow */
+  .earth-doodle {
+    position: static;
+    display: block;
+    width: 85px;
+    height: auto;
+    margin: 0 0 0.5rem auto;
+  }
+
+  /* Research cards: stack text and image vertically */
+  .research-card {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+
+  .research-card-text {
+    width: 100%;
+  }
+
+  .research-card-image {
+    flex: none;
+    width: 100%;
+  }
+
+  .research-card-image img {
+    width: 100%;
+    height: auto;
+  }
 }
 
 
 /* Small decorative Earth illustration */
-
-
 .earth-doodle {
   position: absolute;
   top: 115px;
