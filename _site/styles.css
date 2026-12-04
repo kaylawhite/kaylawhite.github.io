@@ -217,14 +217,13 @@ a:hover {
 }
 
 
-/* Small decorative Earth illustration */
+/* Earth illustration on Home page */
+
 .earth-doodle {
-  position: absolute;
-  top: 115px;
-  right: 100px;
-  width: 120px !important;
-  max-width: 120px !important;
+  float: right;
+  width: 120px;
   height: auto;
+  margin: 0 0 1rem 1.5rem;
 }
 
 /* Earth illustration on Contact page */

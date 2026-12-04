@@ -26,7 +26,7 @@ University of Hawaiʻi at Mānoa
 
 I am a climate and atmospheric scientist interested in understanding how human activities influence the climate system, and how these impacts are represented in Earth system models (ESMs). My research focuses on how human-induced air pollution (aerosols) interacts with the broader climate system, and how we simulate projected climate under future scenarios. Particularly, I focus on anthropogenic aerosol-climate interactions, including aerosol-cloud interactions, aerosol radiative forcing, impacts on climate feedbacks, and their influence on regional and global precipitation. I am also interested in understanding how uncertainty in the representation of microphysical processes in ESMs affects the simulated climate responses. My current research examines how these parameterization uncertainties influence the hydrological cycle, particularly precipitation responses and hydrological sensitivity under extreme climate change.
 
-[Google Scholar](https://scholar.google.com/citations?view_op=list_works&hl=en&hl=en&user=JLfw3AcAAAAJ) · [ORCID](https://orcid.org/0009-0001-7768-9147) · [GitHub](https://github.com/kaylawhite) · [LinkedIn](www.linkedin.com/in/kayla-white20)
+[Google Scholar](https://scholar.google.com/citations?view_op=list_works&hl=en&hl=en&user=JLfw3AcAAAAJ) · [ORCID](https://orcid.org/0009-0001-7768-9147) · [GitHub](https://github.com/kaylawhite) · [LinkedIn](https://www.linkedin.com/in/kayla-white20)
 
 :::
 
